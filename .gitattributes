@@ -13,6 +13,7 @@
 /SECURITY.md -text
 /STATE.md -text
 /VERIFICATION.md -text
+/fixtures/cases.json -text
 /fixtures/expected.json -text
 /rangelab/__init__.py -text
 /rangelab/__main__.py -text
