@@ -109,7 +109,7 @@ optimized process-boundary checks, including both streams closed, help and argum
 Contract and expected labels were frozen before application code. Five fixture inputs
 intended to contain null Range were corrected after the first test run; expected answers
 and contract stayed byte-identical. Original freeze evidence is preserved. This correction
-is disclosed in [research/FREEZE-CORRECTION.md](research/FREEZE-CORRECTION.md).
+is documented in the [fixture review](REVIEW.md).
 ECC review is implementing-agent self-review, not independent audit. Manual boundary
 review remains pending; no hosted/other-runtime/Linux/upstream/live or dedicated
 secret/history-scan assurance. No repository creation/publication/merge/deployment.
